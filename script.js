@@ -1,0 +1,1 @@
+console.log("Website Materi Pemrograman Web siap digunakan");
